@@ -53,14 +53,6 @@ function handleOperatorClick(operatorText) {
   if (firstNumber === "") {
     return;
   }
-  //   if (currentOperator !== null
-  //     //  && secondNumber !== ""
-  //     ) {
-  // const result = calculate(firstNumber, secondNumber, currentOperator);
-  // firstNumber = String(result);
-  // secondNumber = "";
-  // updateDisplay(firstNumber);
-  //   }
   currentOperator = operatorText;
 }
 function handleEqualClick() {
